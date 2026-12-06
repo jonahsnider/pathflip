@@ -229,8 +229,8 @@ importers:
         specifier: 6.0.9
         version: 6.0.9
       knip:
-        specifier: 6.51.1
-        version: 6.51.1
+        specifier: 6.52.0
+        version: 6.52.0
       vite:
         specifier: 'catalog:'
         version: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(yaml@2.9.1)'
@@ -1362,8 +1362,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  knip@6.51.1:
-    resolution: {integrity: sha512-708u8ARC50tYA/dwMrLFWwD7LeD/FQOX7uO8p2Ms9pY0xHSUtpinClv5laFTPj9dig1uHOrHKNAexOA6bADl0w==}
+  knip@6.52.0:
+    resolution: {integrity: sha512-GAYxjBb/id8DnnXigY3sPDdl+933Gf3urGPcrH6eHWEVThtHDSl6MrrOfn8lnnmJ+0a8903FqTDbZQsKwskKYg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -2600,7 +2600,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  knip@6.51.1:
+  knip@6.52.0:
     dependencies:
       formatly: 0.12.3
       get-tsconfig: 4.14.3
